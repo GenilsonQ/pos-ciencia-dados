@@ -60,7 +60,7 @@ A documentação tem como objetivos:
 - Edição: 2022.
 - Data de aquisição: 01/12/2026.
 - Finalidade: referência complementar para a conferência da evolução histórica dos percentuais de mistura de biodiesel ao óleo diesel.
-- Fonte: [Portal oficial da ANP](https://www.gov.br/anp/pt-br).
+- Fonte: [Anuário Estatístico 2022 — ANP](https://www.gov.br/anp/pt-br/centrais-de-conteudo/publicacoes/anuario-estatistico/anuario-estatistico-2022).
 
 As cópias consultadas dessas referências complementares são mantidas localmente, não sendo reproduzidas neste repositório.
 
