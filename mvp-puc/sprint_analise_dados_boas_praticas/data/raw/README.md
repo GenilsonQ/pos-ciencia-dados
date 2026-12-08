@@ -51,6 +51,17 @@ A base consolidada obtida a partir dessa nova consulta apresentou correspondênc
 
 Entretanto, como a resposta original da primeira consulta não foi armazenada, não é possível comprovar a igualdade integral dos registros estaduais entre as duas consultas.
 
+### Datas de aquisição dos snapshots
+
+| Fonte | Base de dados | Data de aquisição |
+| --- | --- | --- |
+| ANP | Preços de combustíveis (2001–2012) | 01/12/2026 |
+| ANP | Preços de combustíveis (2013–2026) | 01/12/2026 |
+| ANP | Produção de biodiesel (2005–2023) | 04/12/2026 |
+| ANP | Produção de biodiesel (2024–2026) | 04/12/2026 |
+| ANP | Vendas de combustíveis (1990–2026) | 04/12/2026 |
+| IBGE | Produção de soja (2005–2025) | 08/12/2026 |
+
 ## 5. Delimitação temporal
 
 O período definido para o MVP compreende janeiro de 2005 a dezembro de 2025.
@@ -65,7 +76,16 @@ Os dados são provenientes de fontes públicas oficiais brasileiras e são utili
 
 A ANP permite a reprodução de suas informações sem fins lucrativos, desde que a fonte seja devidamente identificada.
 
-Os dados do IBGE são provenientes de estatísticas públicas disponibilizadas por meio do SIDRA. Não foi identificada uma licença específica para a consulta utilizada na API.
+Os dados do IBGE utilizados neste projeto correspondem a estatísticas públicas agregadas, disponibilizadas por meio da API SIDRA, no contexto da Política de Dados Abertos do Poder Executivo Federal, instituída pelo Decreto nº 8.777/2016.
+
+A utilização e a redistribuição desses dados fundamentam-se nas diretrizes de livre utilização e reutilização de dados abertos, preservando a atribuição da fonte original.
+
+Não são utilizados microdados sigilosos ou de acesso controlado. Não foi identificada uma licença nominal específica para a consulta realizada.
+
+Referências:
+
+- [Plano de Dados Abertos do IBGE](https://www.ibge.gov.br/acesso-informacao/dados-abertos.html)
+- [Decreto nº 8.777/2016 — Política de Dados Abertos](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm)
 
 A autoria institucional dos dados permanece atribuída à ANP e ao IBGE, respectivamente.
 
