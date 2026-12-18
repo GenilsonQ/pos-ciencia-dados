@@ -30,7 +30,7 @@ As quantidades de registros das planilhas XLSX desconsideram as linhas introdut�
 ### Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP)
 
 - [Produção de biocombustíveis](https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/producao-de-biocombustiveis)
-- [Série histórica do levantamento de preços de combustíveis](https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-estatisticos/serie-historica-do-levantamento-de-precos)
+- [Série histórica do levantamento de preços de combustíveis](https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/serie-historica-do-levantamento-de-precos)
 - [Vendas de derivados de petróleo e biocombustíveis](https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/vendas-de-derivados-de-petroleo-e-biocombustiveis)
 
 ### Instituto Brasileiro de Geografia e Estatística (IBGE)
@@ -100,4 +100,4 @@ A utilização de versões estáticas e versionadas no GitHub permite reproduzir
 - Data de publicação dos snapshots no repositório: 08/12/2026.
 - Commit inicial dos snapshots: `61e5cfd`.
 
-Os arquivos tratados e consolidados serão disponibilizados separadamente na pasta `data/processed/`.
+Os arquivos tratados e consolidados encontram-se disponíveis separadamente na pasta [data/processed/](../processed/).
