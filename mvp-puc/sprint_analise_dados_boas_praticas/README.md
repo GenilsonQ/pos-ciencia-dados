@@ -1,4 +1,6 @@
-# MVP — Análise de Dados e Boas Práticas
+# MVP - Análise de Dados e Boas Práticas
+
+## Contexto e objetivo
 
 Este projeto investiga o comportamento temporal e regional da produção de biodiesel no Brasil entre 2005 e 2025, considerando suas associações com a produção de soja, os percentuais regulamentados de mistura de biodiesel e os preços e volumes de vendas de óleo diesel.
 
