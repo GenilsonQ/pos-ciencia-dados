@@ -1,18 +1,4 @@
-
 # MVP — Análise de Dados e Boas Práticas
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/GenilsonQ/pos-ciencia-dados/blob/main/mvp-puc/sprint_analise_dados_boas_praticas/MVP_Analise_de_Dados_e_Boas_Praticas_Biodiesel.ipynb)
-
-## Identificação do projeto
-
-**Título:** Análise exploratória da produção de biodiesel no Brasil: uma abordagem regional e temporal (2005–2025)
-
-**Autor:** Genilson do Nascimento Carvalho Júnior  
-**Curso:** Pós-graduação em Ciência de Dados e Analytics — PUC-Rio  
-**Sprint:** Análise de Dados e Boas Práticas  
-**Versão:** v1.0 — 18/12/2026
-
-## Contexto e objetivo
 
 Este projeto investiga o comportamento temporal e regional da produção de biodiesel no Brasil entre 2005 e 2025, considerando suas associações com a produção de soja, os percentuais regulamentados de mistura de biodiesel e os preços e volumes de vendas de óleo diesel.
 
