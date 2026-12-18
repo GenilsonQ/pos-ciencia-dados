@@ -75,7 +75,7 @@ Os resultados devem ser interpretados considerando as limitações metodológica
 
 Para executar o projeto:
 
-1. Acesse o notebook principal pelo botão **Open in Colab**, disponível no início deste README.
+1. Acesse o [notebook principal](MVP_Analise_de_Dados_e_Boas_Praticas_Biodiesel.ipynb) e clique no botão **Open in Colab**, disponível no início do notebook.
 2. Conecte-se a um ambiente de execução Python no Google Colab.
 3. Execute todas as células na ordem apresentada, utilizando a opção **Executar tudo**.
 4. Consulte os resultados, as visualizações e a auditoria final dos dados.
