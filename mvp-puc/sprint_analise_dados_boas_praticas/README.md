@@ -28,7 +28,7 @@ A integração das cinco bases tratadas resultou nas seguintes características:
 |---|---|
 | Período | Janeiro de 2005 a dezembro de 2025 |
 | Abrangência geográfica | Cinco grandes regiões brasileiras |
-| Unidade de observação | Mês e região |
+| Unidade de observação | Ano, mês e região |
 | Registros | 1.260 |
 | Atributos | 11 |
 | Granularidade da produção de soja | Anual e regional |
