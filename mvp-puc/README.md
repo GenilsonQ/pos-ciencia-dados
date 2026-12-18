@@ -17,3 +17,11 @@ Este projeto desenvolve um pipeline de dados em nuvem para integrar dados públi
 A solução foi implementada no Databricks utilizando PySpark, tabelas Delta e arquitetura Medallion, com organização dos dados nas camadas Bronze, Silver e Gold. A partir dos dados tratados e integrados, foram realizadas análises históricas e regionais sobre a produção de soja, a produção de biodiesel e a utilização de matérias-primas derivadas da soja.
 
 📂 [Acessar o MVP de Engenharia de Dados](sprint_engenharia_dados/README.md)
+
+## 3) Análise de Dados e Boas Práticas
+
+Este projeto investiga o comportamento temporal e regional da produção de biodiesel no Brasil entre 2005 e 2025, considerando dados públicos da ANP e do IBGE/PAM.
+
+O estudo contempla a integração das bases de dados, a análise exploratória, a comparação de alternativas de pré-processamento e a investigação de associações entre a produção de biodiesel, a produção de soja, o contexto regulatório e o mercado de combustíveis.
+
+📂 [Acessar o MVP de Análise de Dados e Boas Práticas](sprint_analise_dados_boas_praticas/README.md)
