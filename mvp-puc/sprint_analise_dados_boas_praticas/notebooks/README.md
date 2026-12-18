@@ -60,11 +60,11 @@ Os notebooks auxiliares documentam os procedimentos utilizados na investigação
 
 Alguns procedimentos podem depender do carregamento manual dos arquivos originais ou de consultas às fontes externas, refletindo o ambiente utilizado durante as etapas de investigação.
 
-Para garantir maior estabilidade e consistência das análises, o notebook oficial do MVP utilizará os arquivos estáticos e versionados disponibilizados no GitHub.
+Para garantir maior estabilidade e consistência das análises, o notebook oficial do MVP utiliza os arquivos estáticos e versionados disponibilizados no GitHub.
 
 Dessa forma, eventuais atualizações nas fontes oficiais não modificarão automaticamente os dados utilizados no estudo.
 
-Os notebooks auxiliares possuem caráter complementar e não substituem o notebook principal do MVP, que concentrará a integração das bases, a análise exploratória dos dados e as decisões de pré-processamento, conforme o template oficial da disciplina.
+Os notebooks auxiliares possuem caráter complementar e não substituem o [notebook principal do MVP](../MVP_Analise_de_Dados_e_Boas_Praticas_Biodiesel.ipynb), que concentra a integração das bases, a análise exploratória dos dados e as decisões de pré-processamento, conforme o template oficial da disciplina.
 
 ## 6. Diretórios relacionados
 
